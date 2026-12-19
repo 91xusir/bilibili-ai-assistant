@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilibili AI 视频助手</title>
+<meta name="description" content="Bilibili AI 视频助手：在哔哩哔哩视频页右侧提供基于字幕的 AI 章节总结、可跳转字幕时间轴与口播广告识别/自动跳过。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    padding: 32px 18px;
+    background:
+      radial-gradient(800px 420px at 15% 0%, rgba(22, 128, 142, .35), transparent 70%),
+      radial-gradient(700px 420px at 100% 100%, rgba(76, 45, 118, .32), transparent 70%),
+      #0c1322;
+    color: #e8eef7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    line-height: 1.75;
+  }
+  main { width: 100%; max-width: 760px; }
+  .badge { display: inline-block; color: #39d6cd; background: #14343a; border: 1px solid #24505a; border-radius: 999px; padding: 4px 13px; font-size: 13px; letter-spacing: .04em; }
+  h1 { font-size: clamp(30px, 6vw, 46px); line-height: 1.25; margin: 18px 0 10px; }
+  .tag { color: #39d6cd; }
+  .sub { color: #a7b6cc; font-size: 18px; margin: 0 0 26px; }
+  .card { background: #131f35; border: 1px solid #263754; border-radius: 18px; padding: 22px 26px; }
+  ul { margin: 0; padding-left: 1.3em; }
+  li { margin: 7px 0; }
+  li::marker { color: #39d6cd; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  a.btn { display: inline-block; text-decoration: none; color: #eaf3fb; border: 1px solid #35506f; background: #152541; border-radius: 12px; padding: 10px 18px; font-weight: 600; }
+  a.btn.primary { background: #1d8f91; border-color: #39d6cd; color: #fff; }
+  a { color: #7fe6e0; text-underline-offset: 3px; }
+  footer { margin-top: 28px; color: #8091a9; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge">Chrome 扩展 · Manifest V3</div>
+  <h1>Bilibili <span class="tag">AI 视频助手</span></h1>
+  <p class="sub">在哔哩哔哩视频页右侧显示一个基于字幕的内容助手：章节总结、可点击时间轴，以及口播广告识别与自动跳过。</p>
+  <div class="card">
+    <ul>
+      <li>带时间点的章节总结与概览，点击即可跳到对应播放位置</li>
+      <li>完整字幕时间轴，当前字幕随播放高亮，广告片段标红</li>
+      <li>口播广告识别：按你的设置自动跳过，或播放到广告时询问确认</li>
+      <li>默认使用 Kimi 网页版登录态，也支持填写自己的 OpenAI 兼容接口</li>
+    </ul>
+  </div>
+  <div class="links">
+    <a class="btn primary" href="privacy.html">隐私权政策</a>
+    <a class="btn" href="https://github.com/91xusir/bilibili-ai-assistant">GitHub 仓库</a>
+    <a class="btn" href="https://github.com/91xusir/bilibili-ai-assistant/issues">问题反馈</a>
+    <a class="btn" href="mailto:xingctd@gmail.com">联系开发者</a>
+  </div>
+  <footer>独立第三方扩展，非哔哩哔哩官方产品。最后更新：2026 年 12 月 19 日。</footer>
+</main>
+</body>
+</html>
