@@ -1,6 +1,11 @@
 # Chrome Web Store Listing — Bilibili AI 视频助手
 
 > Last Updated: 2026-12-19
+>
+> **Chrome Web Store item ID:** `mkbcalnbhbpooaffgloionhlfbbphfaf`
+> **Developer dashboard:** https://chrome.google.com/webstore/devconsole/68dfd556-99e8-45a4-9f20-202669a37c70/mkbcalnbhbpooaffgloionhlfbbphfaf/edit
+> **当前状态：待审核（Submitted，2026-12-19）**
+> **商店链接（审核通过并自动发布后生效）：** https://chromewebstore.google.com/detail/mkbcalnbhbpooaffgloionhlfbbphfaf
 
 ## Store Listing
 
@@ -155,7 +160,7 @@ https://91xusir.github.io/bilibili-ai-assistant/privacy.html
 
 | Version | Date | Changes | Status |
 |---------|------|---------|--------|
-| 1.2.0 | 2026-12-19 | 首次提交 Chrome Web Store。基于 package.json 版本 1.2.0；包含视频章节总结、可点击字幕时间轴、口播广告识别与跳过、Markdown/JSON 导出、Kimi 网页版与 OpenAI 兼容接口两种 AI 接入方式。 | Submitted |
+| 1.2.0 | 2026-12-19 | 首次提交 Chrome Web Store。基于 package.json 版本 1.2.0；包含视频章节总结、可点击字幕时间轴、口播广告识别与跳过、Markdown/JSON 导出、Kimi 网页版与 OpenAI 兼容接口两种 AI 接入方式。 | 待审核（Submitted） |
 
 ## Review Notes
 
@@ -174,8 +179,16 @@ https://91xusir.github.io/bilibili-ai-assistant/privacy.html
 - 默认 Kimi 网页版依赖用户在浏览器中登录 kimi.com，且使用了其网页端接口（非官方公开开发者 API）；接口变化可能导致 Kimi 方式失效。用户可切换 OpenAI 兼容接口。
 - 广告识别只基于字幕文本，可能漏判或误判；用户可调整最短广告时长或关闭自动跳过。
 - 扩展未在 manifest 中声明 `icons`（工具栏使用 Chrome 默认字母图标）；商店 128×128 图标作为商品详情资源上传。后续版本可在 manifest 补充图标。
-- `host_permissions: ["https://*/*"]` 范围较广（设计需要，支持任意 OpenAI 兼容端点），审核时可能需要额外说明；理由已逐项解释。
+- `host_permissions: ["https://*/*"]` 范围较广（设计需要，支持任意 OpenAI 兼容端点），审核时可能需要额外说明；理由已逐项解释。提交时控制台弹出「发布将被推迟」提示：因「所有网站的权限」可能必须接受深入审核、发布时间可能延迟；选择「提请审核」后成功提交。
+
+### Submission Record
+
+- 2026-12-19：开发者后台账号 xingctd@gmail.com 下新建商品（ID `mkbcalnbhbpooaffgloionhlfbbphfaf`），上传 `bilibili-ai-assistant-v1.2.0.zip`（38,061 字节，SHA-256 `3DED8EE51BA51B50AFD9EB45FADF61005A8D59D4D3B65814644499BE6C57A40A`），软件包版本 1.2.0。
+- 已填写：说明（1,507 字符）、类别「工具」、语言「中文（中国）」、商店图标 128×128、屏幕截图 1280×800、小型宣传图块 440×280、首页网址、支持信息网址；已保存隐私权：单一用途、4 项权限理由、数据使用（身份验证信息/网络记录/网站内容）、3 项有限使用认证、隐私权政策网址；已保存测试说明。
+- 分发：免费；公开；所有地区。
+- 已点击「提请审核」并确认，控制台显示状态「待审核」、提示「已提交此项内容。」；提交时的「审核通过后自动发布」选项为勾选状态。
+- 待 Google 审核；审核通过前，Chrome 应用商店公开链接不会生效。
 
 ### Rejection History
 
-无（首次提交）。
+无（首次提交，审核中）。
